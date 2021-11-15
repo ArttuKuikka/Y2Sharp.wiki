@@ -1,0 +1,1 @@
+by default false. Set to true if you want to write debug info to console
