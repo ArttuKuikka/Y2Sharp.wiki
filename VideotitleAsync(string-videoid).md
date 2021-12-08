@@ -1,0 +1,1 @@
+Returns a new string containing the video title. WARNING might contain illegal characters!
