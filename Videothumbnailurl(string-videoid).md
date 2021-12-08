@@ -1,0 +1,1 @@
+Returns a new string that contains URL for the video thumbnail
