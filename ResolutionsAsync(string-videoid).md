@@ -1,0 +1,1 @@
+Returns a list of video resolution strings from the provided videoid
