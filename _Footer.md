@@ -1,1 +1,0 @@
-Find usefull info about Y2Sharp
